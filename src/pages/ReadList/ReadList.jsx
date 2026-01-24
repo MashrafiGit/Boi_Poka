@@ -47,7 +47,7 @@ const ReadList = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 lg:px-0 my-10">
       <div className="bg-[#1313130D] rounded-2xl py-8 mb-8">
-        <h1 className="text-3xl font-bold text-center">Books</h1>
+        <h1 className="text-3xl font-medium text-center">Books</h1>
       </div>
 
       <div className="flex justify-center mb-10">
@@ -135,10 +135,10 @@ const HorizontalBookCard = ({ book }) => {
         <img src={image} alt={bookName} className="h-44 object-contain" />
       </figure>
       <div className="flex-1">
-        <h2 className="text-2xl font-bold mb-3">{bookName}</h2>
+        <h2 className="text-2xl font-medium md:font-bold mb-3">{bookName}</h2>
         <p className="text-[#131313CC] font-medium mb-4">By : {author}</p>
         <div className="flex flex-wrap items-center gap-4 mb-4">
-          <span className="font-bold">Tag</span>
+          <span className="font-medium md:font-bold">Tag</span>
           {tags?.map((tag, idx) => (
             <span
               key={idx}

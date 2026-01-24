@@ -30,7 +30,6 @@ const PagesToRead = () => {
   useEffect(() => {
     const storedIds = getStoredBook() || [];
     if (allBooks?.length > 0) {
-      // টাইপ mismatch দূর করতে String conversion ব্যবহার করা হয়েছে
       const filteredBooks = allBooks.filter((book) =>
         storedIds.some((id) => String(id) === String(book.bookId)),
       );
@@ -52,7 +51,6 @@ const PagesToRead = () => {
     "#FFBB28",
   ];
 
-  // যদি কোনো বই রিড লিস্টে না থাকে
   if (readBooks.length === 0) {
     return (
       <div className="h-[80vh] flex flex-col justify-center items-center">
@@ -69,7 +67,7 @@ const PagesToRead = () => {
       <ResponsiveContainer width="100%" height={500}>
         <BarChart
           data={readBooks}
-          margin={{ top: 20, right: 30, left: 20, bottom: 5 }}
+          margin={{ top: 20, right: 30, left: 0, bottom: 5 }}
         >
           <CartesianGrid strokeDasharray="3 3" vertical={false} />
           <XAxis

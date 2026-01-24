@@ -65,21 +65,21 @@ const BookDetails = () => {
       </div>
 
       <div className="flex flex-col">
-        <h2 className="text-4xl font-bold text-[#131313] mb-4 font-playfair">
+        <h2 className="text-xl sm:text-2xl md:text-4xl font-medium md:font-bold text-[#131313] mb-4 font-playfair">
           {bookName}
         </h2>
-        <p className="text-xl font-medium text-[#131313CC] mb-4">
+        <p className="text-base md:text-xl font-medium text-[#131313CC] mb-4">
           By : {author}
         </p>
-        <div className="border-y border-gray-200 py-3 mb-4 text-xl font-medium text-[#131313CC]">
+        <div className="border-y border-gray-200 py-3 mb-4 text-lg sm:text-xl font-medium text-[#131313CC]">
           {category}
         </div>
         <p className="text-[#131313B3] leading-7 mb-6">
-          <span className="font-bold text-[#131313]">Review : </span>
+          <span className="font-medium md:font-bold text-[#131313]">Review : </span>
           {review}
         </p>
         <div className="flex items-center gap-4 mb-6">
-          <span className="font-bold text-[#131313]">Tag</span>
+          <span className="font-medium md:font-bold text-[#131313]">Tag</span>
           <div className="flex gap-3">
             {tags?.map((tag, index) => (
               <span
@@ -97,21 +97,21 @@ const BookDetails = () => {
             <tbody>
               <tr>
                 <td className="py-2 text-[#131313B3]">Number of Pages:</td>
-                <td className="py-2 font-bold text-[#131313]">{totalPages}</td>
+                <td className="py-2 font-medium md:font-bold text-[#131313]">{totalPages}</td>
               </tr>
               <tr>
                 <td className="py-2 text-[#131313B3]">Publisher:</td>
-                <td className="py-2 font-bold text-[#131313]">{publisher}</td>
+                <td className="py-2 font-medium md:font-bold text-[#131313]">{publisher}</td>
               </tr>
               <tr>
                 <td className="py-2 text-[#131313B3]">Year of Publishing:</td>
-                <td className="py-2 font-bold text-[#131313]">
+                <td className="py-2 font-medium md:font-bold text-[#131313]">
                   {yearOfPublishing}
                 </td>
               </tr>
               <tr>
                 <td className="py-2 text-[#131313B3]">Rating:</td>
-                <td className="py-2 font-bold text-[#131313]">{rating}</td>
+                <td className="py-2 font-medium md:font-bold text-[#131313]">{rating}</td>
               </tr>
             </tbody>
           </table>
@@ -120,13 +120,13 @@ const BookDetails = () => {
         <div className="flex gap-4">
           <button
             onClick={() => handleMarkAsRead(bookId)}
-            className="btn btn-outline border-gray-300 px-8 text-lg font-semibold capitalize hover:bg-[#1313131A] hover:text-black"
+            className="btn btn-outline border-gray-300 px-8 text-lg font-medium md:font-semibold capitalize hover:bg-[#1313131A] hover:text-black"
           >
             Read
           </button>
           <button
             onClick={() => handleWishlist(bookId)}
-            className="btn bg-[#50B1C1] text-white px-8 text-lg font-semibold border-none capitalize hover:bg-[#3e8e9c]"
+            className="btn bg-[#50B1C1] text-white px-8 text-lg font-medium md:font-semibold border-none capitalize hover:bg-[#3e8e9c]"
           >
             Wishlist
           </button>
