@@ -16,14 +16,12 @@ const ReadList = () => {
 
   useEffect(() => {
     if (data) {
-      // Read List লোড করা
       const storedReadIds = getStoredBook();
       const myReadList = data.filter((book) =>
         storedReadIds.includes(book.bookId),
       );
       setReadList(myReadList);
 
-      // Wishlist লোড করা
       const storedWishIds = getStoredWishlist();
       const myWishlist = data.filter((book) =>
         storedWishIds.includes(book.bookId),
