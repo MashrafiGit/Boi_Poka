@@ -211,6 +211,6 @@ This project was built to practice and understand:
 
 ---
 
-💡 **Learning-by-Doing React Project**  
-📌 **React Fundamentals & Routing Focused**  
+💡 **Learning-by-Doing React Project**
+📌 **React Fundamentals & Routing Focused**
 🚀 **First Step Toward Scalable React Applications**
