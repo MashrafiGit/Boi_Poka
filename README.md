@@ -150,11 +150,20 @@ boi-poka/<br/>
 ## 🚀 Getting Started
 
 ### Run Locally
-
+1. Open your terminal and run the following command to clone the repository to your local machine:
 ```bash
-git clone https://github.com/your-username/boi-poka.git
+git clone https://github.com/MashrafiGit/boi_poka
+```
+2. Navigate into the project directory:
+```bash
 cd boi-poka
+```
+3. Install the dependencies:
+```bash
 npm install
+```
+4. Start the development server:
+```bash
 npm run dev
 ```
 **or**
